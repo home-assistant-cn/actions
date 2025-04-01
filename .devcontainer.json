@@ -1,0 +1,4 @@
+{
+	"name": "home-assistant-cn/actions",
+	"image": "mcr.microsoft.com/devcontainers/base:bullseye"
+}
